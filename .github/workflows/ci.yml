@@ -51,7 +51,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Ruby    
-        uses: ruby/setup-ruby@09a7688d3b55cf0e976497ff046b70949eeaccfd # https://github.com/ruby/setup-ruby/releases/tag/v1.288.0
+        uses: ruby/setup-ruby@0cb964fd540e0a24c900370abf38a33466142735 # https://github.com/ruby/setup-ruby/releases/tag/v1.305.0
         with:
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
 
