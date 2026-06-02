@@ -1,5 +1,5 @@
 # Match GitHub Pages Ruby version (see https://pages.github.com/versions)
-FROM ruby:3.3.4@sha256:d4233f4242ea25346f157709bb8417c615e7478468e2699c8e86a4e1f0156de8
+FROM ruby:4.0.5@sha256:bd5075f77ac998fa5b61e37842717d1a29482b0e02ab74e2a2a8ae371d121b32
 
 # Install Jekyll and Bundler
 RUN gem install jekyll bundler
